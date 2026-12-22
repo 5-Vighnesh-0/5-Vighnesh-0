@@ -9,6 +9,7 @@ I'm doing an M.Eng. in Computer Science and Applications at Virginia Tech (Innov
 ## Current focus
 
 - AI agents and LLM evaluation
+- Security for AI agent tools (MCP)
 - Network intrusion detection with machine learning and graph neural networks
 - Email authentication and security (SPF, DKIM, DMARC)
 - Full-stack apps with Python, TypeScript and React
@@ -28,6 +29,10 @@ I'm doing an M.Eng. in Computer Science and Applications at Virginia Tech (Innov
 
 A live GitHub App that reviews pull requests with an LLM agent and leaves at most five inline comments, only where it finds a likely bug or security problem. On 12 held-out PRs it scored 100% precision and 60% recall, and it resisted 8 of 8 planted prompt-injection attacks. [Live site](https://diffmate-kgzb.onrender.com)
 
+### [MCP Guard](https://github.com/5-Vighnesh-0/mcp-guard)
+
+A security gateway in Go between AI agents and the MCP servers that give them tools. It checks every message both ways: it enforces a policy, redacts leaked secrets, and blocks poisoned tool descriptions, tools that change after approval and tools that imitate another server's. On a benchmark of 80 attacks across 7 OWASP MCP Top 10 categories it caught 48, with 0 false positives on 500 benign calls and 0.12 ms median added latency. [Benchmark results](https://github.com/5-Vighnesh-0/mcp-guard/blob/main/bench/RESULTS.md)
+
 ### [SentinelStream](https://github.com/5-Vighnesh-0/sentinelstream)
 
 Real-time network intrusion detection on a single laptop CPU. It groups live traffic or a PCAP into flows, scores each flow with a Random Forest and an Isolation Forest, and streams alerts to a React dashboard. F1 score of 0.96 on unseen CICIDS2017 traffic, with a median of 4 ms per flow.
@@ -42,7 +47,7 @@ A four-person team research project that models network traffic as a graph, with
 
 ## Skills
 
-**Languages:** Python, TypeScript, JavaScript, SQL, Bash, Java, C, C++
+**Languages:** Python, TypeScript, Go, JavaScript, SQL, Bash, Java, C, C++
 
 **Machine learning:** LLM agents and tool calling, LLM evaluation, graph neural networks, Pandas, NumPy, Keras
 
