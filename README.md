@@ -41,6 +41,10 @@ Real-time network intrusion detection on a single laptop CPU. It groups live tra
 
 A live email security analyzer. Give it a domain and it checks SPF, DKIM, DMARC, MX and blocklists, then returns a 0 to 100 score, the exact records to publish and a DMARC rollout plan. Its results matched the independent checkdmarc reference on 100% of facts across 20 live domains.
 
+### [Ward Downtime Board](https://github.com/5-Vighnesh-0/ward-downtime)
+
+An offline-first bed board for hospital wards. When the EHR or the network goes down, tablets keep admitting, moving and discharging patients, then merge safely once the ward server is back. Two admits into one bed open a conflict for a charge nurse instead of overwriting each other. Tested with 20 simulated tablets under seeded partitions and crashes, 20,000 nightly property-test runs and 5 network-fault scenarios. Synthetic data only. [Live demo](https://ward-downtime.vercel.app) (one tap to try it, resets nightly)
+
 ### GNN intrusion detection
 
 A four-person team research project that models network traffic as a graph, with hosts as nodes and flows as edges. We implemented E-GraphSAGE with an attention-based aggregation extension, evaluated it on two NetFlow intrusion datasets, and added an LLM layer that explains alerts in plain language.
