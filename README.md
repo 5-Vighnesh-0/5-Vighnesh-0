@@ -35,7 +35,7 @@ A security gateway in Go between AI agents and the MCP servers that give them to
 
 ### [SentinelStream](https://github.com/5-Vighnesh-0/sentinelstream)
 
-Real-time network intrusion detection on a single laptop CPU. It groups live traffic or a PCAP into flows, scores each flow with a Random Forest and an Isolation Forest, and streams alerts to a React dashboard. F1 score of 0.96 on unseen CICIDS2017 traffic, with a median of 4 ms per flow.
+Real-time network intrusion detection on a single laptop CPU. It groups live traffic or a PCAP into flows, scores each flow with a Random Forest and an Isolation Forest, and streams alerts to a React dashboard. Its Random Forest has an F1 score of 0.96 on held-out CICIDS2017 traffic, at a median 4 ms per flow.
 
 ### [MailGuard Pro](https://mailguardpro.site)
 
