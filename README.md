@@ -27,7 +27,7 @@ I'm doing an M.Eng. in Computer Science and Applications at Virginia Tech (Innov
 
 ### [DiffMate](https://github.com/5-Vighnesh-0/diffmate)
 
-A live GitHub App that reviews pull requests with an LLM agent and leaves at most five inline comments, only where it finds a likely bug or security problem. On 12 held-out PRs it scored 100% precision and 60% recall, and it resisted 8 of 8 planted prompt-injection attacks. [Live site](https://diffmate-kgzb.onrender.com)
+A live GitHub App that reviews pull requests with an LLM agent and leaves at most five inline comments, only where it finds a likely bug or security problem. On 12 held-out PRs it scored 100% precision and 60% recall, and it resisted 8 of 8 planted prompt-injection attacks. [Live site](https://diffmate-nine.vercel.app)
 
 ### [MCP Guard](https://github.com/5-Vighnesh-0/mcp-guard)
 
