@@ -45,6 +45,10 @@ A live email security analyzer. Give it a domain and it checks SPF, DKIM, DMARC,
 
 An offline-first bed board for hospital wards. When the EHR or the network goes down, tablets keep admitting, moving and discharging patients, then merge safely once the ward server is back. Two admits into one bed open a conflict for a charge nurse instead of overwriting each other. Tested with 20 simulated tablets under seeded partitions and crashes, 20,000 nightly property-test runs and 5 network-fault scenarios. Synthetic data only. [Live demo](https://ward-downtime.vercel.app) (one tap to try it, resets nightly)
 
+### [Bandcheck](https://github.com/5-Vighnesh-0/bandcheck)
+
+A checker for iOS and Android projects. It reads the source and reports whether the app requests the store age signal that California expects from 1 January 2027, with the file and line to fix where there is one. The website reads files in the browser and never uploads them, and the same engine runs from the command line with exit codes for CI. No dependencies, and 32 automated tests on Node 20 and 24. Not legal advice. [Live site](https://bandcheck-roan.vercel.app), with a [guide](https://bandcheck-roan.vercel.app/guide.html) to the request code
+
 ### GNN intrusion detection
 
 A four-person team research project that models network traffic as a graph, with hosts as nodes and flows as edges. We implemented E-GraphSAGE with an attention-based aggregation extension, evaluated it on two NetFlow intrusion datasets, and added an LLM layer that explains alerts in plain language.
