@@ -47,7 +47,7 @@ An offline-first bed board for hospital wards. When the EHR or the network goes 
 
 ### [Bandcheck](https://github.com/5-Vighnesh-0/bandcheck)
 
-A checker for iOS and Android projects. It reads the source and reports whether the app requests the store age signal that California expects from 1 January 2027, with the file and line to fix where there is one. The website reads files in the browser and never uploads them, and the same engine runs from the command line with exit codes for CI. No dependencies, and 31 automated tests on Node 20 and 24. Not legal advice. [Live site](https://bandcheck-roan.vercel.app)
+A checker for iOS and Android projects. It reads the source and reports whether the app requests the store age signal that California expects from 1 January 2027, with the file and line to fix where there is one. The website reads files in the browser and never uploads them, and the same engine runs from the command line with exit codes for CI. No dependencies, and 32 automated tests on Node 20 and 24. Not legal advice. [Live site](https://bandcheck-roan.vercel.app), with a [guide](https://bandcheck-roan.vercel.app/guide.html) to the request code
 
 ### GNN intrusion detection
 
