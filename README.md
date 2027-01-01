@@ -41,6 +41,10 @@ Real-time network intrusion detection on a single laptop CPU. It groups live tra
 
 A live email security analyzer. Give it a domain and it checks SPF, DKIM, DMARC, MX and blocklists, then returns a 0 to 100 score, the exact records to publish and a DMARC rollout plan. Its results matched the independent checkdmarc reference on 100% of facts across 20 live domains.
 
+### [Monthproof](https://monthproof.vercel.app)
+
+A free beta for bookkeepers. Drop in a year of a client's bank and card statement PDFs and it shows which months are missing, repeated or don't tie to the next one, then exports an Excel workbook, a QuickBooks CSV per account, a printable report and a message asking the client for what's missing. Everything runs in the browser, so statements are never uploaded. TypeScript and pdf.js with no backend, 148 unit tests and 22 browser tests in CI. Tried so far on generated statements and a few published samples, not yet on a broad set of real ones, and it can't read scans.
+
 ### [Ward Downtime Board](https://github.com/5-Vighnesh-0/ward-downtime)
 
 An offline-first bed board for hospital wards. When the EHR or the network goes down, tablets keep admitting, moving and discharging patients, then merge safely once the ward server is back. Two admits into one bed open a conflict for a charge nurse instead of overwriting each other. Tested with 20 simulated tablets under seeded partitions and crashes, 20,000 nightly property-test runs and 5 network-fault scenarios. Synthetic data only. [Live demo](https://ward-downtime.vercel.app) (one tap to try it, resets nightly)
